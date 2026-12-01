@@ -2,7 +2,7 @@
 
 Internship take-home: browse, search, compare sellers, pay (simulated) and get a digital key.
 
-React 19 + TypeScript + Vite, Go (standard library HTTP), REST, PostgreSQL 17. Built with Claude Code; see the [development log](docs/DEVELOPMENT_LOG.md) for a summary per task.
+React 19 + TypeScript + Vite, Go (standard library HTTP), REST, PostgreSQL 17. Built with Claude Code; see the [development log](docs/DEVELOPMENT_LOG.md) for a stage-by-stage summary.
 
 ## Run it
 

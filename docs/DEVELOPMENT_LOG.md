@@ -116,8 +116,8 @@ Created `backend/internal/seed/games.txt` and `backend/internal/seed/seed.go`:
 Implemented `backend/internal/home/home.go`:
 - `GET /api/nav` serves header navigation links from `nav_links`.
 - `GET /api/home` returns the ordered, enabled rows from `home_blocks` (`slug`, `type`, `title`).
-- `GET /api/home/blocks/{slug}` looks up the block's `type` and `config` JSON and dispatches to its dedicated provider in the `providers` map: `banner`, `categories`, `best_sellers` (combining 30-day paid sales with popularity), `deals` (filtering by `minDiscount`), `collection` (configurable by `type`, `genre`, `newest`), `price_tiers` (under €5/€10/€20/€30 counts), and `sellers` (top verified sellers).
-- **Fixed along the way:** `best_sellers`, `deals`, and `collection` initially showed the same game multiple times due to regional variants; added `SELECT DISTINCT ON (game)` subqueries so each title appears once per row.
+- `GET /api/home/blocks/{slug}` looks up the block's `type` and `config` JSON and dispatches to its dedicated provider in the `providers` map: `banner`, `categories`, `best_sellers` (combining 30-day paid sales with popularity), `deals` (filtering by `minDiscount`), `collection` (configurable by `type`, `genre`, `newest`), `price_tiers` (under €2/€5/€10/€20 counts), and `sellers` (top verified sellers).
+- **Fixed along the way:** `best_sellers` initially showed the same game multiple times through its regional variants; added `SELECT DISTINCT ON (game)` (which `deals` and `collection` already used) so each title appears once per row.
 
 ---
 
