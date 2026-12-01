@@ -1,0 +1,39 @@
+services:
+  db:
+    image: postgres:17-alpine
+    environment: { POSTGRES_USER: market, POSTGRES_PASSWORD: market, POSTGRES_DB: market }
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: pg_isready -U market
+      interval: 2s
+      retries: 20
+
+  api:
+    build: ./backend
+    environment:
+      DATABASE_URL: postgres://market:market@db:5432/market
+      KEY_SECRET: local-development-secret-only
+      SEED: "true"
+    ports: ["8080:8080"]
+    depends_on: { db: { condition: service_healthy } }
+
+  web:
+    image: node:22-alpine
+    working_dir: /app
+    command: sh -c "npm ci && npm run dev -- --host"
+    environment: { API_URL: "http://api:8080" }
+    volumes: ["./frontend:/app", "web_modules:/app/node_modules"]
+    ports: ["5173:5173"]
+    depends_on: [api]
+
+  # docker compose run --rm test
+  test:
+    image: golang:1.27-alpine
+    profiles: [test]
+    working_dir: /src
+    command: go test ./...
+    environment: { TEST_DATABASE_URL: "postgres://market:market@db:5432/market" }
+    volumes: ["./backend:/src", "gomod:/go/pkg/mod", "gobuild:/root/.cache/go-build"]
+    depends_on: { db: { condition: service_healthy } }
+
+volumes: { pgdata: {}, web_modules: {}, gomod: {}, gobuild: {} }
