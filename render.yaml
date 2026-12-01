@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: marketplace-api
+    runtime: docker
+    rootDir: backend
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - { key: DATABASE_URL, sync: false }      # Neon connection string
+      - { key: FRONTEND_ORIGIN, sync: false }   # e.g. https://your-app.vercel.app
+      - { key: KEY_SECRET, generateValue: true }
+      - { key: COOKIE_SECURE, value: "true" }
+      - { key: SEED, value: "true" }
