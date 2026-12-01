@@ -1,6 +1,6 @@
 # Development Log
 
-Stage-by-stage prompts and responses reconstructing how this Eneba-style digital game key marketplace was built, from initial scoping and design tokens through backend, frontend, testing, and deployment.
+Stage-by-stage prompts and responses of how this Eneba-style digital game key marketplace was built, from initial scoping and design tokens through backend, frontend, testing, and deployment.
 
 ---
 
