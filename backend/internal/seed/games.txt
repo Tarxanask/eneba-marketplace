@@ -1,0 +1,78 @@
+# name | steam app id | publisher | release | genres | list € | street € | popularity | os (w,m,l) | variants | aliases | description
+# variants: steam-global steam-europe steam-us xbox-global xbox-europe psn-europe psn-us gog-global rockstar-global epic-global ubisoft-europe
+Grand Theft Auto V Enhanced|3240220|Rockstar Games|2025-03-04|action,open-world,multiplayer|29.99|9.47|9900|w|rockstar-global,steam-europe|gta 5 gta v gta5|Three very different criminals, one sprawling city and an online mode that refuses to end.
+Grand Theft Auto V|271590|Rockstar Games|2015-04-14|action,open-world,multiplayer|29.99|9.48|9700|w|rockstar-global,xbox-global,psn-europe|gta 5 gta v gta5|Pull off heists across Los Santos and Blaine County, alone or with a crew online.
+Red Dead Redemption 2|1174180|Rockstar Games|2019-12-05|action,adventure,open-world,story|59.99|12.26|9600|w|rockstar-global,steam-global,xbox-global|rdr2 rdr 2|An outlaw gang runs out of road at the end of the Wild West.
+Elden Ring|1245620|Bandai Namco|2022-02-25|action,rpg,open-world,souls-like|59.99|27.40|9500|w|steam-global,steam-europe,xbox-global,psn-europe|eldenring souls|Cross the Lands Between, beat impossible bosses and become Elden Lord.
+Cyberpunk 2077|1091500|CD PROJEKT RED|2020-12-10|action,rpg,open-world,story|59.99|19.85|9300|w,m|gog-global,steam-global,xbox-europe,psn-europe|cp2077 cyber punk|Chase immortality through Night City as a mercenary with a ghost in your head.
+Baldur's Gate 3|1086940|Larian Studios|2023-08-03|rpg,strategy,co-op,story|59.99|38.90|9200|w,m|steam-global,gog-global,steam-europe|bg3 bg 3|A party-based RPG where nearly every bad idea is a valid solution.
+God of War|1593500|PlayStation Publishing|2022-01-14|action,adventure,story|49.99|14.42|9000|w|steam-global,steam-europe|gow kratos|Kratos and his son cross the Norse wilds to scatter ashes from the highest peak.
+God of War Ragnarök|2322010|PlayStation Publishing|2024-09-19|action,adventure,story|59.99|30.10|8300|w|steam-global,steam-europe,psn-europe|gow ragnarok kratos|Fimbulwinter is here. Father and son go looking for answers before the end of the world.
+Hogwarts Legacy|990080|Warner Bros. Games|2023-02-10|action,rpg,open-world|59.99|11.75|8900|w|steam-global,xbox-europe,psn-europe|harry potter|Attend Hogwarts in the 1800s, learn spells and uncover an old secret.
+The Witcher 3: Wild Hunt|292030|CD PROJEKT RED|2015-05-18|rpg,open-world,story|29.99|5.99|8800|w|gog-global,steam-global,xbox-global|witcher3 witcher iii tw3|Track the child of prophecy across a war-torn world full of contracts and consequences.
+Clair Obscur: Expedition 33|1903340|Kepler Interactive|2025-04-24|rpg,story|49.99|29.80|8700|w|steam-global,xbox-global|expedition 33 e33|Turn-based combat with real-time parries, set in a painted world that is counting down.
+Black Myth: Wukong|2358720|Game Science|2024-08-20|action,rpg,souls-like|59.99|41.20|8500|w|steam-global|wukong monkey king|An action RPG built on Journey to the West, with a staff and many angry bosses.
+Monster Hunter Wilds|2246340|Capcom|2025-02-28|action,rpg,co-op,multiplayer|69.99|36.50|8200|w|steam-global,steam-europe,xbox-europe|mh wilds mhw|Hunt colossal monsters in lands where the weather is as dangerous as the wildlife.
+Monster Hunter: World|582010|Capcom|2018-08-09|action,rpg,co-op,multiplayer|29.99|9.15|7100|w|steam-global|mhw mh world|Track, trap and carve your way through a living ecosystem with up to three friends.
+Hollow Knight: Silksong|1030300|Team Cherry|2025-09-04|metroidvania,indie,action|19.99|16.90|8800|w,m,l|steam-global,xbox-global|silksong hornet|Hornet climbs a kingdom of silk and song, needle in hand.
+Hollow Knight|367520|Team Cherry|2017-02-24|metroidvania,indie,action|14.79|6.45|7900|w,m,l|steam-global,gog-global|hk|Explore a ruined insect kingdom full of secrets, shortcuts and heartbreak.
+Stardew Valley|413150|ConcernedApe|2016-02-26|indie,simulation,rpg,co-op|13.99|8.10|8100|w,m,l|steam-global,gog-global|sdv farming|Inherit a farm, meet the town, forget what time it is.
+Terraria|105600|Re-Logic|2011-05-16|indie,sandbox,co-op,adventure|9.75|3.10|8000|w,m,l|steam-global,gog-global|2d minecraft|Dig, fight, explore and build in a sandbox that keeps growing.
+Palworld|1623730|Pocketpair|2024-01-19|survival,open-world,co-op|28.99|17.60|7900|w,m|steam-global,xbox-global|pokemon with guns|Catch creatures, put them to work and build a base together.
+Valheim|892970|Coffee Stain Publishing|2021-02-02|survival,co-op,sandbox|19.50|9.30|7700|w,m,l|steam-global|viking|A Viking survival sandbox for one to ten players, best with mead.
+Rust|252490|Facepunch Studios|2018-02-08|survival,multiplayer,action|39.99|18.40|7600|w,m|steam-global,steam-europe|rust survival|Wake up with a rock. Trust nobody.
+Project Zomboid|108600|The Indie Stone|2013-11-08|survival,simulation,co-op|19.50|10.20|8600|w,m,l|steam-global|pz zombie|An isometric zombie sandbox that opens with: this is how you died.
+DayZ|221100|Bohemia Interactive|2018-12-13|survival,multiplayer,open-world|44.99|21.70|7000|w|steam-global,xbox-europe|day z zombie|Survive a post-Soviet wilderness where players are the real threat.
+The Forest|242760|Endnight Games|2018-04-30|survival,horror,co-op|16.79|5.20|6900|w|steam-global|forest cannibals|A plane crash, a missing son and a forest with neighbours.
+Raft|648800|Axolot Games|2022-06-20|survival,co-op,sandbox|19.99|9.60|6200|w|steam-global||Grow a few planks into a floating home, while a shark disagrees.
+Subnautica|264710|Unknown Worlds|2018-01-23|survival,adventure,open-world|29.99|8.75|6700|w,m|steam-global,xbox-global|ocean|Crash on an alien ocean world and go deeper than you should.
+ARK: Survival Evolved|346110|Studio Wildcard|2017-08-27|survival,multiplayer,open-world|14.99|4.90|6100|w,m,l|steam-global,xbox-global|dinosaurs dino|Tame dinosaurs, build tribes, lose it all overnight.
+Phasmophobia|739630|Kinetic Games|2020-09-18|horror,co-op,indie|18.99|9.80|7200|w|steam-global|ghost|Four-player ghost hunting where the ghost hears you talk.
+Lethal Company|1966720|Zeekerss|2023-10-23|horror,co-op,indie|9.75|5.85|7300|w|steam-global||Collect scrap on abandoned moons. Meet the quota. Keep the screaming down.
+Among Us|945360|Innersloth|2018-11-16|multiplayer,indie,party|4.99|1.95|6800|w|steam-global|sus amongus impostor|Finish tasks, find the impostor, lose friends.
+It Takes Two|1426210|Electronic Arts|2021-03-26|co-op,adventure,party|39.99|7.90|7800|w|steam-global,xbox-global|it takes 2 couples|A co-op-only adventure where every chapter is a new idea.
+Deep Rock Galactic|548430|Coffee Stain Publishing|2020-05-13|co-op,action,shooter|29.99|7.20|6600|w|steam-global|drg dwarf|Dwarves, guns and tunnels. Rock and stone.
+Portal 2|620|Valve|2011-04-18|puzzle,co-op,story|9.75|1.80|7000|w,m,l|steam-global|glados|Think with portals, again, and this time with a friend.
+Portal|400|Valve|2007-10-10|puzzle,story|9.75|1.45|5900|w,m,l|steam-global|glados cake|Test chambers, a portal gun and a promise of cake.
+Hades|1145360|Supergiant Games|2020-09-17|roguelike,indie,action|24.50|9.90|7400|w,m|steam-global,epic-global|zagreus|Fight out of the Underworld, die, gossip, repeat.
+Dead Cells|588650|Motion Twin|2018-08-06|roguelike,metroidvania,indie|24.99|10.40|6300|w,m,l|steam-global||Fast, sharp action-platforming where every run rewrites the map.
+Slay the Spire|646570|Mega Crit|2019-01-23|roguelike,strategy,indie|24.50|7.30|6400|w,m,l|steam-global|sts deckbuilder cards|The deckbuilder that started a genre.
+Balatro|2379780|Playstack|2024-02-20|roguelike,strategy,indie|13.99|9.95|7500|w,m|steam-global,xbox-global|poker cards|Illegal poker hands and jokers that break maths.
+Inscryption|1092790|Devolver Digital|2021-10-19|roguelike,horror,indie|19.99|7.70|5800|w,m,l|steam-global|cards|A card game in a dark cabin. Something is off about the cards.
+Risk of Rain 2|632360|Gearbox Publishing|2020-08-11|roguelike,co-op,shooter|24.99|7.60|6000|w|steam-global|ror2|The longer you take, the harder it gets. Stack items until it is absurd.
+The Binding of Isaac: Rebirth|250900|Nicalis|2014-11-04|roguelike,indie,action|14.99|5.10|6100|w,m,l|steam-global|tboi|Randomised basement shooter with hundreds of items and no mercy.
+Celeste|504230|Maddy Makes Games|2018-01-25|indie,platformer,story|19.99|5.60|5900|w,m,l|steam-global||A precise platformer about climbing a mountain and being kinder to yourself.
+Cuphead|268910|Studio MDHR|2017-09-29|indie,platformer,co-op|19.99|10.80|6500|w,m|steam-global,xbox-global||Hand-drawn 1930s cartoons that hit very hard.
+Undertale|391540|Toby Fox|2015-09-15|indie,rpg,story|9.99|3.30|6200|w,m,l|steam-global|sans papyrus|The RPG where nobody has to die.
+Outer Wilds|753640|Annapurna Interactive|2020-06-18|adventure,indie,puzzle|22.99|11.40|6000|w|steam-global,xbox-global|space mystery|Explore a tiny solar system stuck in a time loop.
+The Elder Scrolls V: Skyrim Special Edition|489830|Bethesda|2016-10-28|rpg,open-world,adventure|39.99|7.95|8000|w|steam-global,xbox-global|skyrim tes5 elder scrolls 5|Dragons, shouts and the longest to-do list in fantasy.
+Fallout 4|377160|Bethesda|2015-11-10|rpg,open-world,shooter|19.99|4.85|7300|w|steam-global,xbox-global|fo4|Leave the vault, find your son, build forty settlements first.
+Starfield|1716740|Bethesda|2023-09-06|rpg,open-world,adventure|69.99|21.90|6600|w|steam-global,xbox-global|space|Build a ship, join a crew and scan a thousand planets.
+Dark Souls III|374320|Bandai Namco|2016-04-12|action,rpg,souls-like|59.99|19.70|7000|w|steam-global,xbox-europe|ds3 dark souls 3|The fire fades and the lords go without thrones.
+Dark Souls: Remastered|570940|Bandai Namco|2018-05-24|action,rpg,souls-like|39.99|16.30|6200|w|steam-global|ds1 dark souls 1|Ring two bells. It gets worse from there.
+Sekiro: Shadows Die Twice|814380|Activision|2019-03-22|action,souls-like,adventure|59.99|28.60|7200|w|steam-global,xbox-europe|shinobi|A one-armed wolf, a deflect button and no shortcuts.
+Resident Evil 4|2050650|Capcom|2023-03-24|horror,action,shooter|39.99|15.40|7500|w,m|steam-global,xbox-europe,psn-europe|re4 re 4 remake leon|Leon goes to a village to find the president's daughter.
+Resident Evil 2|883710|Capcom|2019-01-25|horror,action|39.99|8.60|6800|w,m|steam-global|re2 re 2 remake|Raccoon City, one very tall stalker and not enough bullets.
+Resident Evil Village|1196590|Capcom|2021-05-07|horror,action|39.99|9.20|6900|w,m|steam-global,xbox-europe|re8 re village lady dimitrescu|Ethan Winters, a snowbound village and its four lords.
+The Last of Us Part I|1888930|PlayStation Publishing|2023-03-28|action,adventure,story|59.99|23.70|7100|w|steam-global,steam-europe|tlou last of us 1|Joel and Ellie cross a ruined America.
+Marvel's Spider-Man Remastered|1817070|PlayStation Publishing|2022-08-12|action,adventure,open-world|59.99|18.90|7400|w|steam-global,steam-europe|spiderman spider man|Swing across Manhattan and try to make rent.
+Horizon Zero Dawn Complete Edition|1151640|PlayStation Publishing|2020-08-07|action,rpg,open-world|49.99|13.20|6500|w|steam-global|hzd aloy|Hunt machines in a far future that forgot its past.
+Assassin's Creed Valhalla|2208920|Ubisoft|2020-11-10|action,rpg,open-world|59.99|11.40|6700|w|ubisoft-europe,xbox-global|ac valhalla assassins vikings|Lead a Viking clan from Norway to England.
+Assassin's Creed Odyssey|812140|Ubisoft|2018-10-05|action,rpg,open-world|59.99|8.90|6600|w|ubisoft-europe,xbox-europe|ac odyssey assassins greece|Become a legend in ancient Greece, one quest marker at a time.
+Forza Horizon 5|1551360|Xbox Game Studios|2021-11-09|racing,open-world,multiplayer|59.99|24.30|8100|w|steam-global,xbox-global|fh5 cars|An open-world racing festival across Mexico.
+Assetto Corsa|244210|505 Games|2014-12-19|racing,simulation|19.99|3.54|7700|w|steam-global,psn-europe|ac sim racing cars|A modder's favourite driving simulator.
+Euro Truck Simulator 2|227300|SCS Software|2012-10-18|simulation,racing,open-world|19.99|4.40|7800|w,m,l|steam-global,steam-europe|ets2 ets 2 trucks|Haul freight across Europe with the radio on.
+Cities: Skylines|255710|Paradox Interactive|2015-03-10|simulation,strategy,sandbox|27.99|4.95|6800|w,m,l|steam-global,xbox-europe|city builder|Build a city. Then fix its traffic, forever.
+RimWorld|294100|Ludeon Studios|2018-10-17|simulation,strategy,indie|31.99|24.80|7500|w,m,l|steam-global|colony|A sci-fi colony sim run by an AI that enjoys drama.
+Factorio|427520|Wube Software|2020-08-14|simulation,strategy,sandbox|32.00|29.40|7300|w,m,l|steam-global|factory|The factory must grow.
+Satisfactory|526870|Coffee Stain Publishing|2024-09-10|simulation,sandbox,co-op|39.99|24.10|7100|w|steam-global|factory|First-person factory building on an alien planet.
+Stellaris|281990|Paradox Interactive|2016-05-09|strategy,simulation,multiplayer|39.99|9.40|6500|w,m,l|steam-global|space 4x|Grand strategy among the stars, from first contact to galactic crisis.
+Europa Universalis IV|236850|Paradox Interactive|2013-08-13|strategy,simulation|39.99|7.80|5600|w,m,l|steam-global|eu4 eu 4|Four centuries of diplomacy, trade and coloured maps.
+Crusader Kings III|1158310|Paradox Interactive|2020-09-01|strategy,rpg,simulation|49.99|15.60|6300|w,m,l|steam-global|ck3 ck 3|A medieval dynasty simulator powered by family grudges.
+Hearts of Iron IV|394360|Paradox Interactive|2016-06-06|strategy,simulation,multiplayer|49.99|10.90|6700|w,m,l|steam-global|hoi4 hoi 4 ww2|Lead any nation through the Second World War.
+Sid Meier's Civilization VI|289070|2K|2016-10-21|strategy,multiplayer|59.99|5.30|7200|w,m,l|steam-global,epic-global|civ 6 civ vi civ6|One more turn.
+Total War: Warhammer III|1142710|SEGA|2022-02-17|strategy,multiplayer|59.99|21.60|6400|w,m,l|steam-global|tww3 total war 3|Huge fantasy armies and a campaign against Chaos.
+Divinity: Original Sin 2|435150|Larian Studios|2017-09-14|rpg,strategy,co-op|44.99|14.90|6600|w,m|steam-global,gog-global|dos2 larian|Tactical role-playing where the floor is usually on fire.
+Street Fighter 6|1364780|Capcom|2023-06-01|fighting,multiplayer|59.99|17.80|6300|w|steam-global|sf6|World tours, modern controls and very loud fireballs.
+Tekken 8|1778820|Bandai Namco|2024-01-25|fighting,multiplayer|69.99|22.40|6400|w|steam-global,xbox-europe|tekken8|The Mishima family reunion, as polite as ever.
+Warhammer 40,000: Space Marine 2|2183900|Focus Entertainment|2024-09-09|action,shooter,co-op|59.99|25.70|7600|w|steam-global,xbox-europe|wh40k 40k space marine ii|Purge Tyranid swarms as Lieutenant Titus.
